@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+.DS_Store
+# chiaki-ng exports contain console registration keys and possibly PSN tokens.
+*.ini
+*.plist
+*.log
+local-profiles/
